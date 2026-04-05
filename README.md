@@ -1,4 +1,5 @@
-# 🐾 AI Animal Rescue & Shelter Management System
+# 🐾 AI Animal Rescue & Shelter Management System(It gets the job done so yeah)
+
 
 ## 📌 Project Overview
 This project is an AI-based web application designed to help animal rescue NGOs manage rescued animals efficiently. It allows tracking, monitoring, and adoption management in a centralized system.
