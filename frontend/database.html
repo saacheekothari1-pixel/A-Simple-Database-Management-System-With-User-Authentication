@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="index.html" class="back-btn">⬅</a>
+
+<h2>Animal Database</h2>
+
+<button onclick="logout()">Logout</button>
+
+<br><br>
+
+<!-- 🔍 SEARCH -->
+<input type="text" id="search" placeholder="Search by name..." onkeyup="searchAnimal()">
+
+<br><br>
+
+<!-- 🎯 FILTER -->
+<button onclick="filterAdopted()">Show Adopted Only</button>
+<button onclick="loadData()">Show All</button>
+
+<br><br>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Type</th>
+<th>Name</th>
+<th>Image</th>
+<th>Color</th>
+<th>Age</th>
+<th>Location</th>
+<th>Status</th>
+<th>Adoption</th>
+<th>Adopted By</th>
+<th>Medical</th>
+<th>Actions</th>
+</tr>
+
+<tbody id="data"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+<script>
+checkAuth();
+loadData();
+</script>
+
+</body>
+</html>
